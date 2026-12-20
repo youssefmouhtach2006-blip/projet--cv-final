@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+header, main, footer {
+  max-width: 960px;
+  margin: 16px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+header {
+  background: #0f3d5e;
+  color: #ffffff;
+  text-align: center;
+}
+
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.photo-profil {
+  margin: 0 0 12px;
+}
+
+.photo-profil img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+}
+
+.photo-profil figcaption {
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+h2 {
+  color: #0f3d5e;
+  margin-top: 0;
+}
+
+mark {
+  background: #dbeafe;
+  padding: 0 4px;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+dd {
+  margin: 4px 0 10px 16px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.carte {
+  border: 1px solid #cbd5e1;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.carte h3 {
+  margin: 0 0 8px;
+  color: #0f3d5e;
+  font-size: 1.05rem;
+}
+
+.carte p {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  max-width: 450px;
+}
+
+input, textarea, button {
+  padding: 8px;
+  font-family: inherit;
+}
+
+button {
+  background: #0f3d5e;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  background: transparent;
+  color: #475569;
+}
+
+@media (max-width: 850px) {
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+}
